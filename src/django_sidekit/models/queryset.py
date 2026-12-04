@@ -1,6 +1,6 @@
 from django.db import models
 from django.core.exceptions import ObjectDoesNotExist
-from django_extension.schema.errors import NotFoundError, ForbiddenError
+from django_sidekit.schema.errors import NotFoundError, ForbiddenError
 
 __all__ = [
     "ExtendedQuerySet",

@@ -4,12 +4,12 @@
 ```python
 INSTALLED_APPS = [
     ...,
-    "django_extension"
+    "django_sidekit"
 ]
 
 REST_FRAMEWORK = {
     ...,
-    "DEFAULT_FILTER_BACKENDS": ["django_extension.filters.ModelFilter"],
+    "DEFAULT_FILTER_BACKENDS": ["django_sidekit.filters.ModelFilter"],
 }
 ```
 

@@ -25,13 +25,13 @@ dependencies = [
 graphene-django-pagination = { url = "https://github.com/instruct-br/graphene-django-pagination/archive/master.zip" }
 
 [tool.hatch.build.targets.sdist]
-include = ["src/django_extension"]
+include = ["src/django_sidekit"]
 
 [tool.hatch.build.targets.wheel]
-include = ["src/django_extension"]
+include = ["src/django_sidekit"]
 
 [tool.hatch.build.targets.wheel.sources]
-"src/django_extension" = "django_extension"
+"src/django_sidekit" = "django_sidekit"
 
 [build-system]
 requires = ["hatchling"]

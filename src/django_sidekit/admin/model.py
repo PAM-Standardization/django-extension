@@ -6,7 +6,7 @@ from django.db.models import Model, QuerySet
 from django.http import JsonResponse
 from django.utils.html import format_html
 from django.utils.safestring import mark_safe
-from django_extension.serializers import SimpleSerializer
+from django_sidekit.serializers import SimpleSerializer
 from rest_framework.reverse import reverse
 from rest_framework.serializers import ModelSerializer
 

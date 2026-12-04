@@ -1,6 +1,6 @@
 from typing import Optional
 
-from django_extension.schema.permissions import GraphQLPermissions, GraphQLResolve
+from django_sidekit.schema.permissions import GraphQLPermissions, GraphQLResolve
 from graphene_django.forms.mutation import DjangoModelFormMutation
 
 

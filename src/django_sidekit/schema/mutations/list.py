@@ -3,9 +3,9 @@ from typing import Optional
 
 import graphene
 from django.db.models import QuerySet
-from django_extension.schema.permissions import GraphQLResolve, GraphQLPermissions
-from django_extension.schema.types.enum import get_global_enum_registry
-from django_extension.serializers import EnumField
+from django_sidekit.schema.permissions import GraphQLResolve, GraphQLPermissions
+from django_sidekit.schema.types.enum import get_global_enum_registry
+from django_sidekit.serializers import EnumField
 from graphene import InputField, ClientIDMutation, InputObjectType
 from graphene.types.utils import yank_fields_from_attrs
 from graphene_django.registry import get_global_registry

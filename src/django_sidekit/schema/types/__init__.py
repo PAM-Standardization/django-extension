@@ -7,7 +7,7 @@ __all__ = [
 ]
 
 from django.db.models import QuerySet
-from django_extension.schema.interfaces import ExtendedInterface
+from django_sidekit.schema.interfaces import ExtendedInterface
 import graphene_django_optimizer
 from graphql import GraphQLResolveInfo
 from graphene_django import DjangoObjectType
