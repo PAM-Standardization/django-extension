@@ -1,6 +1,6 @@
 [project]
 name = "django-extension"
-version = "1.0.0"
+version = "1.1.0"
 description = "Extended class for Django usage"
 authors = [{ name = "Elodie Morin", email = "elodie.morin@ensta-bretagne.fr" }]
 requires-python = ">=3.12,<3.14"
